@@ -23,14 +23,6 @@ const Achievements = () => {
               key={item}
               className="bg-gray-300 h-48 sm:h-64 rounded-lg shadow-md"
             >
-              <ul>
-                <li>
-                  <img
-                    src="/src/assets/IMG-20250612-WA0001 (2) (1) (1).jpg"
-                    alt="pictures of achievements"
-                  />
-                </li>
-              </ul>
             </div>
           ))}
         </div>
