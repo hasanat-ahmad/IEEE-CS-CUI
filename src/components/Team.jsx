@@ -11,8 +11,6 @@ const Team = () => {
     { role: "Operations Manager", name: "Muhammad Bilal Saleem" },
   ];
 
-  // const webMasters = Array(4).fill({ role: "Web Master", name: "Iman Fatima" });
-  // const jointSecretaries = Array(6).fill({ name: "Iman Fatima" });
 
   const jointSecretaries = [
     { name: "Hammad Khaliq" },
@@ -40,19 +38,10 @@ const Team = () => {
               <h3 className="font-bold text-lg">{member.role}</h3>
               <p className="text-gray-600">{member.name}</p>
             </div>
-  
+
           ))}
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-          {/* {webMasters.map((member, index) => (
-            <div key={index} className="text-center">
-              <div className="bg-gray-300 w-32 h-32 mx-auto rounded-lg shadow-md mb-4"></div>
-              <h3 className="font-bold">{member.role}</h3>
-              <p className="text-gray-600">{member.name}</p>
-            </div>
-          ))} */}
-        </div>
 
         <h3 className="text-2xl font-bold mb-8">Joint Secretaries</h3>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
