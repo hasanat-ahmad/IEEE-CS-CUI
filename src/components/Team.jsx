@@ -12,7 +12,16 @@ const Team = () => {
   ];
 
   // const webMasters = Array(4).fill({ role: "Web Master", name: "Iman Fatima" });
-  const jointSecretaries = Array(6).fill({ name: "Iman Fatima" });
+  // const jointSecretaries = Array(6).fill({ name: "Iman Fatima" });
+
+  const jointSecretaries = [
+    { name: "Hammad Khaliq" },
+    { name: "Mahnoor Fatima" },
+    { name: "Wadeea Imran" },
+    { name: "Shaharyar Zia" },
+    { name: "Fatima Azaz" },
+    { name: "Uswa Fazal" },
+  ];
 
   return (
     <section
